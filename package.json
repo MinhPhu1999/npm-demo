@@ -1,0 +1,25 @@
+{
+  "name": "viet-validators",
+  "version": "0.1.0",
+  "description": "Bộ validator dữ liệu cho Việt Nam: email, số điện thoại, CMND/CCCD, mật khẩu, tên đăng nhập.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "validator",
+    "việt nam",
+    "vietnam",
+    "số điện thoại",
+    "phone",
+    "cccd",
+    "cmnd",
+    "email"
+  ],
+  "author": "",
+  "license": "MIT"
+}
